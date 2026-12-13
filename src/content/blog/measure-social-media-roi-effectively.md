@@ -35,7 +35,7 @@ Measuring ROI involves connecting social media activities to quantifiable busine
 
 Here are key metrics to consider:
 
-- Website Traffic from Social Media: Track how many visitors come to your website directly from your social channels. Tools like Google Analytics are essential for this. Look at not just the volume of traffic, but also its quality, do these visitors stay on your site, visit multiple pages, and convert?
+- Website Traffic from Social Media: Track how many visitors come to your website directly from your social channels. Tools like [Google Analytics](/en/blog/website-analytics-your-guide-to-key-metrics) are essential for this. Look at not just the volume of traffic, but also its quality, do these visitors stay on your site, visit multiple pages, and convert?
 
 - Conversion Rates: This is perhaps the most direct measure of ROI. Track how many social media visitors complete a desired action, such as making a purchase, filling out a contact form, or downloading a resource.
 

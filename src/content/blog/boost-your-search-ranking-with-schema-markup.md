@@ -18,7 +18,7 @@ serviceNum: 02
 ---
 
 > Schema markup is a code that helps search engines like Google understand the context of your website content more effectively.
-> By providing structured data, it can lead to rich results in search listings, making your business more visible.
+> By providing structured data, it can lead to [rich results](/en/blog/technical-seo-the-engine-under-your-website) in search listings, making your business more visible.
 > Implementing schema markup is a key step for businesses looking to improve their online presence in Saudi Arabia and the Gulf.
 
 Understanding how search engines interpret your website is crucial for online success. While search engines have become incredibly sophisticated, they still rely on clear signals to understand the specific content on your pages. This is where schema markup comes into play. It's a powerful tool that can significantly boost your website's visibility and performance in search results.
@@ -82,7 +82,7 @@ Cloud Valley specializes in helping businesses like yours harness the power of s
 > ترميز المخطط هو تقنية تعطي محركات البحث مثل جوجل فهماً أعمق لمحتوى موقعك، مما يؤدي لنتائج بحث مميزة وزيادة الزيارات.
 > يساعد تطبيق هذا الترميز عملك على تحسين حضوره الرقمي، خاصة في سوق السعودية والخليج المتنامي.
 
-فهم كيف تفهم محركات البحث موقعك الإلكتروني أمر حيوي للنجاح الرقمي. ورغم تطور هذه المحركات، إلا أنها لا تزال تعتمد على إشارات واضحة لفهم محتوى صفحاتك بدقة. هنا يأتي دور ترميز المخطط (Schema Markup) كأداة قوية يمكن أن تعزز ظهور موقعك وأداءه بشكل كبير في نتائج البحث.
+فهم كيف تفهم محركات البحث موقعك الإلكتروني أمر حيوي للنجاح الرقمي. ورغم تطور هذه المحركات، إلا أنها لا تزال تعتمد على إشارات واضحة لفهم محتوى صفحاتك بدقة. هنا يأتي دور ترميز المخطط (Schema Markup) كأداة قوية يمكن أن تعزز ظهور موقعك وأداءه بشكل كبير في [نتائج البحث](/ar/blog/technical-seo-the-engine-under-your-website).
 
 ## ما هو ترميز المخطط بالتحديد؟
 
@@ -96,7 +96,7 @@ Cloud Valley specializes in helping businesses like yours harness the power of s
 
 النتائج المميزة هي قوائم بحث محسّنة تتجاوز الرابط الأزرق، العنوان، والوصف القياسي. يمكن أن تشمل هذه النتائج تقييمات النجوم، أسعار المنتجات، تواريخ الفعاليات، وصفات الطعام، الأسئلة الشائعة، والمزيد. رؤية هذه الميزات الجذابة في نتائج البحث يمكن أن تزيد بشكل كبير من معدلات النقر إلى الظهور (CTR) لأنها تقدم قيمة وسياقاً فورياً للمستخدم.
 
-علاوة على ذلك، يساعد ترميز المخطط محركات البحث على فهم مدى ملاءمة محتواك للاستعلامات المحددة. هذا الفهم المحسن يمكن أن يؤدي إلى تصنيفات أعلى، خاصة في عمليات البحث المعقدة التي يكون فيها السياق هو المفتاح. وعلى الرغم من أن ترميز المخطط ليس عامل تصنيف مباشر، إلا أن قدرته على تحسين الرؤية وتفاعل المستخدم تساهم بشكل غير مباشر في أداء أفضل لتحسين محركات البحث.
+علاوة على ذلك، يساعد ترميز المخطط محركات البحث على فهم مدى ملاءمة محتواك للاستعلامات المحددة. هذا الفهم المحسن يمكن أن يؤدي إلى تصنيفات أعلى، خاصة في عمليات البحث المعقدة التي يكون فيها السياق هو المفتاح. وعلى الرغم من أن ترميز المخطط ليس عامل تصنيف مباشر، إلا أن قدرته على تحسين الرؤية وتفاعل المستخدم تساهم بشكل غير مباشر في أداء أفضل [لتحسين محركات البحث](/ar/services/search-engine-optimization).
 
 ## أنواع ترميز المخطط التي يجب أخذها في الاعتبار
 
