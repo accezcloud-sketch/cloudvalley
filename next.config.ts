@@ -45,6 +45,12 @@ const nextConfig: NextConfig = {
         destination: "/brand/cloud-valley-logo.png",
         permanent: true,
       })),
+      // Briefly used by the header on 2026-12-22, now the one logo file.
+      {
+        source: "/brand/cloud-valley-mark.svg",
+        destination: "/brand/cloud-valley-logo.svg",
+        permanent: true,
+      },
       // Duplicate of is-your-website-outdated-10-red-flags, removed 2026-07-22.
       {
         source:

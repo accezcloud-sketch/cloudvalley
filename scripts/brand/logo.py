@@ -1,11 +1,9 @@
 """Cloud Valley logo mark, drawn as SVG from measurements of the brand artwork.
 
 Three wavy rings (10 waves each) around a cloud filled with a dot grid.
-  python3 scripts/brand/logo.py   -> writes public/brand/cloud-valley-logo.svg and cloud-valley-mark.svg
-One mark (owner decision). Header and footer: the mark alone, no box (cloud-valley-mark.svg). Square uses: the mark on the dark brand colour, svg(ring_scale=2.0,
-bg="#2a211c", pad=80), square. The PNG and ICO files (public/brand/cloud-valley-logo.png,
-src/app/icon.png, apple-icon.png, favicon.ico, public/og-default.png) are this same logo rendered
-in a headless browser at each size.
+  python3 scripts/brand/logo.py     -> writes public/brand/cloud-valley-logo.svg
+  python3 scripts/brand/render.py   -> renders the PNG/ICO icons and share picture from it
+ONE logo everywhere (owner decision 2026-12-22): the mark alone with no box, svg(ring_scale=2.0, pad=8).
 """
 import math, json, sys
 # Measured from the brand artwork (1200x1520, mark centre 599.5, 559.5): each ring is
@@ -53,8 +51,5 @@ def svg(stroke=6.2, dot_r=9.5, bg=None, size=None, pad=8, thick=False, solid=Fal
     out.append('</svg>')
     return "".join(out)
 if __name__=="__main__":
-    import re
-    logo=re.sub(r' rx="[^"]*"','',svg(ring_scale=2.0,bg="#2a211c",pad=80))
-    open("public/brand/cloud-valley-logo.svg","w").write(logo)
-    # The site header and footer use the mark alone, no box (owner decision 2026-12-22).
-    open("public/brand/cloud-valley-mark.svg","w").write(svg(ring_scale=2.0,bg=None,pad=8))
+    # One logo everywhere: the mark alone, no box (owner decision 2026-12-22).
+    open("public/brand/cloud-valley-logo.svg","w").write(svg(ring_scale=2.0,bg=None,pad=8))

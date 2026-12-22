@@ -75,7 +75,7 @@ export function SiteHeader({ locale, dict }: Props) {
           aria-label={dict.brand.name}
         >
           <Image
-            src="/brand/cloud-valley-mark.svg"
+            src="/brand/cloud-valley-logo.svg"
             alt=""
             width={44}
             height={44}

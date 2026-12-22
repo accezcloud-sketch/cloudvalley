@@ -47,12 +47,12 @@ export const OG_LOCALE: Record<Locale, string> = {
 };
 
 /** Brand lockup (2600x1139 raster) — kept as PNG because social scrapers do not render WebP. */
-/** The company logo (the Cloud Valley mark on its dark brand colour), square. */
+/** The company logo (the Cloud Valley mark, transparent background), square. */
 export const BRAND_IMAGE = `${SITE_URL}/brand/cloud-valley-logo.png`;
 export const BRAND_IMAGE_WIDTH = 512;
 export const BRAND_IMAGE_HEIGHT = 512;
 
-/** Default share image for pages without their own: the logo on its dark colour (public/og-default.png). */
+/** Default share image for pages without their own: the logo on the site's paper colour (public/og-default.png). */
 export const SHARE_IMAGE = `${SITE_URL}/og-default.png`;
 export const SHARE_IMAGE_WIDTH = 1200;
 export const SHARE_IMAGE_HEIGHT = 630;
