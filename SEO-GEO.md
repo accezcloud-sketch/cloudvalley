@@ -55,7 +55,7 @@ The Arabic prompt pins the FAQ heading to `## الأسئلة الشائعة` ver
 
 - **No social profiles exist**, so Organization schema omits `sameAs`. Don't invent them.
 - **Every post is authored by the Organization.** Google's Who/How/Why guidance wants a named `Person` with credentials and `sameAs`.
-- Default share image: `public/og-default.png` (1200x630, the logo lock-up). Logo files live in `public/brand/` (mark SVGs and a 512x512 PNG for structured data); browser icons are `src/app/favicon.ico`, `icon.png` and `apple-icon.png`.
+- One logo only: the dotted cloud mark on the dark brand colour (`public/brand/cloud-valley-logo.svg`, and `.png` 512x512 for structured data). The same logo is the header and footer image, the browser icons (`src/app/favicon.ico`, `icon.png`, `apple-icon.png`) and the default share image (`public/og-default.png`, centred on the same dark colour).
 - Only `addressCountry: "SA"` is asserted. A real registered address would unlock `LocalBusiness`.
 - **Apex → www is a 307 (temporary); it should be 308.** That's Vercel domain config, not code.
 - English is the default (`defaultLocale = "en"`): `/` and any address without a language redirect permanently (308) to `/en…`, never by guessed browser language, and `x-default` points at `/en`.

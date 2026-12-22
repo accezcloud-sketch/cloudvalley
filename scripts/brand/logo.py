@@ -1,11 +1,11 @@
 """Cloud Valley logo mark, drawn as SVG from measurements of the brand artwork.
 
 Three wavy rings (10 waves each) around a cloud filled with a dot grid.
-  python3 scripts/brand/logo.py   -> prints nothing, writes the two SVGs in public/brand/
-Variants: svg() full detail; svg(ring_scale=2.6) bold, for 24 to 64 px (header, footer);
-svg(ring_scale=2.6, solid=True, bg="#2a211c") for browser tab icons.
-PNG and ICO files (src/app/icon.png, apple-icon.png, favicon.ico, public/brand/cloud-valley-logo.png,
-public/og-default.png) were rendered from these SVGs in a headless browser.
+  python3 scripts/brand/logo.py   -> writes public/brand/cloud-valley-logo.svg
+There is ONE logo (owner decision): the dotted mark on the dark brand colour, svg(ring_scale=2.0,
+bg="#2a211c", pad=80), square. The PNG and ICO files (public/brand/cloud-valley-logo.png,
+src/app/icon.png, apple-icon.png, favicon.ico, public/og-default.png) are this same logo rendered
+in a headless browser at each size.
 """
 import math, json, sys
 # Measured from the brand artwork (1200x1520, mark centre 599.5, 559.5): each ring is
@@ -53,5 +53,6 @@ def svg(stroke=6.2, dot_r=9.5, bg=None, size=None, pad=8, thick=False, solid=Fal
     out.append('</svg>')
     return "".join(out)
 if __name__=="__main__":
-    open("public/brand/cloud-valley-mark.svg","w").write(svg())
-    open("public/brand/cloud-valley-mark-bold.svg","w").write(svg(ring_scale=2.6,pad=10))
+    import re
+    logo=re.sub(r' rx="[^"]*"','',svg(ring_scale=2.0,bg="#2a211c",pad=80))
+    open("public/brand/cloud-valley-logo.svg","w").write(logo)

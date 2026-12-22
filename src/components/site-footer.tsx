@@ -20,7 +20,7 @@ export function SiteFooter({ locale, dict }: Props) {
               className="group inline-flex w-fit items-center gap-2.5 text-ink transition-opacity hover:opacity-80"
             >
               <Image
-                src="/brand/cloud-valley-mark-bold.svg"
+                src="/brand/cloud-valley-logo.svg"
                 alt=""
                 width={40}
                 height={40}
