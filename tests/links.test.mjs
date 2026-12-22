@@ -36,7 +36,7 @@ test("every internal link points to a real page", () => {
     ),
   );
   // Addresses that exist without a prerendered .html file.
-  for (const r of ["/", "/robots.txt", "/sitemap.xml", "/icon.png", "/favicon.ico", "/apple-icon.png", "/og-default.png", "/brand/cloud-valley-logo.svg", "/brand/cloud-valley-logo.png", "/ar/feed.xml", "/en/feed.xml"]) routes.add(r);
+  for (const r of ["/", "/robots.txt", "/sitemap.xml", "/icon.png", "/favicon.ico", "/apple-icon.png", "/og-default.png", "/brand/cloud-valley-logo.svg", "/brand/cloud-valley-mark.svg", "/brand/cloud-valley-logo.png", "/ar/feed.xml", "/en/feed.xml"]) routes.add(r);
   for (const f of fs.existsSync(PUBLIC) ? walk(PUBLIC) : []) routes.add("/" + path.relative(PUBLIC, f));
 
   const broken = new Map();

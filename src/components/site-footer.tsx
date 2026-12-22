@@ -20,11 +20,11 @@ export function SiteFooter({ locale, dict }: Props) {
               className="group inline-flex w-fit items-center gap-2.5 text-ink transition-opacity hover:opacity-80"
             >
               <Image
-                src="/brand/cloud-valley-logo.svg"
+                src="/brand/cloud-valley-mark.svg"
                 alt=""
-                width={40}
-                height={40}
-                className="h-9 w-9 md:h-10 md:w-10"
+                width={44}
+                height={44}
+                className="h-10 w-10 md:h-11 md:w-11"
               />
               <span
                 className={`text-lg leading-none tracking-tight md:text-xl ${

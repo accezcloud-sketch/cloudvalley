@@ -75,12 +75,12 @@ export function SiteHeader({ locale, dict }: Props) {
           aria-label={dict.brand.name}
         >
           <Image
-            src="/brand/cloud-valley-logo.svg"
+            src="/brand/cloud-valley-mark.svg"
             alt=""
-            width={40}
-            height={40}
+            width={44}
+            height={44}
             preload
-            className="h-9 w-9 md:h-10 md:w-10"
+            className="h-10 w-10 md:h-11 md:w-11"
           />
           <span
             className={`whitespace-nowrap text-base leading-none tracking-tight min-[380px]:text-lg md:text-xl ${

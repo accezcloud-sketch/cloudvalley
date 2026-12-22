@@ -1,8 +1,8 @@
 """Cloud Valley logo mark, drawn as SVG from measurements of the brand artwork.
 
 Three wavy rings (10 waves each) around a cloud filled with a dot grid.
-  python3 scripts/brand/logo.py   -> writes public/brand/cloud-valley-logo.svg
-There is ONE logo (owner decision): the dotted mark on the dark brand colour, svg(ring_scale=2.0,
+  python3 scripts/brand/logo.py   -> writes public/brand/cloud-valley-logo.svg and cloud-valley-mark.svg
+One mark (owner decision). Header and footer: the mark alone, no box (cloud-valley-mark.svg). Square uses: the mark on the dark brand colour, svg(ring_scale=2.0,
 bg="#2a211c", pad=80), square. The PNG and ICO files (public/brand/cloud-valley-logo.png,
 src/app/icon.png, apple-icon.png, favicon.ico, public/og-default.png) are this same logo rendered
 in a headless browser at each size.
@@ -56,3 +56,5 @@ if __name__=="__main__":
     import re
     logo=re.sub(r' rx="[^"]*"','',svg(ring_scale=2.0,bg="#2a211c",pad=80))
     open("public/brand/cloud-valley-logo.svg","w").write(logo)
+    # The site header and footer use the mark alone, no box (owner decision 2026-12-22).
+    open("public/brand/cloud-valley-mark.svg","w").write(svg(ring_scale=2.0,bg=None,pad=8))
