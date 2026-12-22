@@ -189,7 +189,7 @@ test("the link check catches broken links and images", () => {
     ["Look: ![a chart](/chart.png) here.", "line of its own"],
     ["![a chart](/no-such-file.png)", "not found"],
     ["![a chart](/../secret.png)", "in public/"],
-    ["![](/wady-logo.png)", "line of its own"],
+    ["![](/brand/cloud-valley-logo.png)", "line of its own"],
   ];
   // Pretend the sample articles exist, so only the self-link is wrong.
   const extra = ["/blog/sample", "/blog/sample-other"];
@@ -201,7 +201,7 @@ test("the link check catches broken links and images", () => {
     }
     // And well-formed ones pass.
     const good = fake(
-      "Read [our pricing](/en/pricing), [a guide](/en/blog/sample-other) and [Google](https://developers.google.com/search).\n\n- A [list item](/en/contact)\n\n> Is it fixed?\nNo, [ask us](/en/contact).\n\n![The Wady Cloud logo](/wady-logo.png)",
+      "Read [our pricing](/en/pricing), [a guide](/en/blog/sample-other) and [Google](https://developers.google.com/search).\n\n- A [list item](/en/contact)\n\n> Is it fixed?\nNo, [ask us](/en/contact).\n\n![The Cloud Valley logo](/brand/cloud-valley-logo.png)",
     );
     assert.deepEqual(linkProblems(good), []);
   } finally {

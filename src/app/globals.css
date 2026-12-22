@@ -35,11 +35,6 @@
     --color-accent-deep: #f0a184;
     --color-whatsapp: #25b35a;
   }
-  /* The logo's dark wave line would vanish on a dark page: invert it and
-     turn the hue back so the cloud stays terracotta. */
-  html:not([data-theme="light"]) img[src*="wady-logo"] {
-    filter: invert(1) hue-rotate(180deg);
-  }
   /* Cover illustrations are drawn on light paper; soften them a little. */
   html:not([data-theme="light"]) img[src*="%2Fcover"] {
     filter: brightness(0.9);
@@ -79,11 +74,6 @@ html[data-theme="dark"] {
   --color-accent: #e07a5a;
   --color-accent-deep: #f0a184;
   --color-whatsapp: #25b35a;
-}
-/* The logo's dark wave line would vanish on a dark page: invert it and
-   turn the hue back so the cloud stays terracotta. */
-html[data-theme="dark"] img[src*="wady-logo"] {
-  filter: invert(1) hue-rotate(180deg);
 }
 /* Cover illustrations are drawn on light paper; soften them a little. */
 html[data-theme="dark"] img[src*="%2Fcover"] {

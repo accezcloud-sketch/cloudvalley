@@ -20,11 +20,11 @@ export function SiteFooter({ locale, dict }: Props) {
               className="group inline-flex w-fit items-center gap-2.5 text-ink transition-opacity hover:opacity-80"
             >
               <Image
-                src="/wady-logo.png"
-                alt={`${dict.brand.name} logo`}
+                src="/brand/cloud-valley-mark-bold.svg"
+                alt=""
                 width={40}
-                height={26}
-                className="h-6 w-auto md:h-7"
+                height={40}
+                className="h-9 w-9 md:h-10 md:w-10"
               />
               <span
                 className={`text-lg leading-none tracking-tight md:text-xl ${

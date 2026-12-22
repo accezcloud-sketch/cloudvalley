@@ -38,6 +38,13 @@ const nextConfig: NextConfig = {
         destination: `/:locale/blog/${to}`,
         permanent: true,
       })),
+      // The old logo files (replaced by the Cloud Valley mark, 2026-12-22).
+      // Documents or posts that still point to them get the new logo.
+      ...["/wady-logo.png", "/wady-logo1.png"].map((source) => ({
+        source,
+        destination: "/brand/cloud-valley-logo.png",
+        permanent: true,
+      })),
       // Duplicate of is-your-website-outdated-10-red-flags, removed 2026-07-22.
       {
         source:

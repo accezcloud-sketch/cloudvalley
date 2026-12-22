@@ -47,11 +47,12 @@ export const OG_LOCALE: Record<Locale, string> = {
 };
 
 /** Brand lockup (2600x1139 raster) — kept as PNG because social scrapers do not render WebP. */
-export const BRAND_IMAGE = `${SITE_URL}/wady-logo1.png`;
-export const BRAND_IMAGE_WIDTH = 2600;
-export const BRAND_IMAGE_HEIGHT = 1139;
+/** The company logo (the Cloud Valley mark on its dark brand colour), square. */
+export const BRAND_IMAGE = `${SITE_URL}/brand/cloud-valley-logo.png`;
+export const BRAND_IMAGE_WIDTH = 512;
+export const BRAND_IMAGE_HEIGHT = 512;
 
-/** Default share image for pages without their own (src/app/og-default.png). */
+/** Default share image for pages without their own: the logo lock-up (public/og-default.png). */
 export const SHARE_IMAGE = `${SITE_URL}/og-default.png`;
 export const SHARE_IMAGE_WIDTH = 1200;
 export const SHARE_IMAGE_HEIGHT = 630;
